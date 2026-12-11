@@ -1,5 +1,8 @@
-body {
-    background-color: #FAF7F2;
+header, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
 }
 
 /*Header*/
@@ -72,7 +75,7 @@ h3 {
     background-color: #8B0000;
     color: white;
     max-width: 1200px;
-    width: 100%;          
+    max-width: 100%;          
     margin-inline: auto;
     padding: 5px 20px;
 }
@@ -84,11 +87,11 @@ h3 {
 footer {
     background-color: #8B0000;
     color: white;
-    max-width: 1200px;
     width: 100%;          
     margin-inline: auto;
-    padding: 5px 20px;
     text-align: center;
+    margin: 0;
+    padding: 0;
 }
 
 /*Visning med en storskärm*/
@@ -103,15 +106,13 @@ footer {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        padding: 20px;
-        margin: auto;
+        margin: 0;
     }
 
     header nav ul {
         list-style-type: none;
         display: flex;
         flex-direction: row;
-        gap: 20px;
     }
 
     header nav ul a {

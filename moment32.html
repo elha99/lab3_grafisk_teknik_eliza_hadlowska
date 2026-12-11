@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles2.css">
     <script src="js/main.js" defer></script>
     <title>Moment 3.2</title>
 </head>
@@ -14,15 +14,29 @@
             <button class="menu-toggle">☰</button>
             <nav class="menu" aria-label="main-menu">
                 <ul>
-                    <li><a href="moment31.html">Moment 3.1</a></li>
+                    <li><a href="index.html">Moment 3.1</a></li>
                     <li><a href="moment32.html">Moment 3.2</a></li>
                 </ul>
             </nav>
     </header>
     <main>
         <section>
-            <!--Beskriv på webbsidan vilken teknik du använt för att infoga videobakgrunden med HTML/CSS, 
-            och om du hittat en länk/guide som du använt som grund - gör en länk till denna sida.-->
+            <!-- Videon -->
+            <div class="background-video">
+                <video autoplay muted loop playsinline id="myVideo">
+                    <source src="videos/brasan.mp4" type="video/mp4">
+                </video>
+            <!-- Text ovanpå bakgrundsvideon -->
+                <h2 class="video-heading">Moment 3.2 - Videobakgrund</h2>
+                <div class="content">
+                    <p> Min videobakgrund filmade jag med min mobil i 17 sekunder och kortade ner den i DaVinci Resolve till 10 sekunder. 
+                        Jag tog hjälp av <a href="https://www.w3schools.com/howto/howto_css_fullscreen_video.asp">w3schools</a> som visade 
+                        ett bra exempel hur en bakgrundsvideo läggs in i både HTML och CSS. HTML-elementet som användes var video med 
+                        attributerna autoplay, muted, loop och playsinline. Jag använder mig av mp4-format mestadels för att det gick inte 
+                        att välja något av de populära formaten som WebM eller Ogg på DaVinci Resolve. Det som missades var att bakgrunden 
+                        skulle helst vara liggande för att undvika fula svarta ytor på sidorna.</p>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
