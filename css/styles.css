@@ -1,16 +1,37 @@
 body {
-    background-color: rgba(255, 228, 196, 0.473);
+    background-color: #FAF7F2;
 }
 
 /*Header*/
+header {
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+}
+
+header nav ul {
+    list-style-type: none;
+    text-align: left;
+    padding: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    font-size: 1.3rem;
+}
+
+header nav ul a {
+    text-decoration: none;
+    color: white;
+}
+
+header nav ul a:hover {
+    color: rgb(53, 53, 53);
+}
+
 /*Hamburgermenyn*/
 .menu {
     display: none;
     width: 100%;
-}
-
-.menu a {
-    border-bottom: 1px solid;
 }
 
 .menu.open {
@@ -21,8 +42,52 @@ body {
     display: block;
 }
 
+/*Videon*/
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+.questions {
+    background-color: #8B0000;
+    color: white;
+    max-width: 1200px;
+    width: 100%;          
+    margin-inline: auto;
+    padding: 5px 20px;
+}
+
+.questions p {
+    font-size: 1.25rem;
+}
+
 footer {
-    background-color: bisque;
+    background-color: #8B0000;
+    color: white;
+    max-width: 1200px;
+    width: 100%;          
+    margin-inline: auto;
+    padding: 5px 20px;
 }
 
 /*Visning med en storskärm*/
@@ -37,7 +102,6 @@ footer {
         display: flex;
         flex-direction: row;
         justify-content: space-between;
-        background-color: bisque;
         padding: 20px;
         margin: auto;
     }
@@ -51,7 +115,7 @@ footer {
 
     header nav ul a {
         text-decoration: none;
-        color: black;
+        color: white;
         font-size: 1.5rem;
         font-weight: bold;
         align-items: center;
