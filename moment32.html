@@ -24,6 +24,7 @@
             <!-- Videon -->
             <div class="background-video">
                 <video autoplay muted loop playsinline id="myVideo">
+                    <source src="videos/brasan.webm" type="video/webm">
                     <source src="videos/brasan.mp4" type="video/mp4">
                 </video>
             <!-- Text ovanpå bakgrundsvideon -->
@@ -32,9 +33,10 @@
                     <p> Min videobakgrund filmade jag med min mobil i 17 sekunder och kortade ner den i DaVinci Resolve till 10 sekunder. 
                         Jag tog hjälp av <a href="https://www.w3schools.com/howto/howto_css_fullscreen_video.asp">w3schools</a> som visade 
                         ett bra exempel hur en bakgrundsvideo läggs in i både HTML och CSS. HTML-elementet som användes var video med 
-                        attributerna autoplay, muted, loop och playsinline. Jag använder mig av mp4-format mestadels för att det gick inte 
-                        att välja något av de populära formaten som WebM eller Ogg på DaVinci Resolve. Det som missades var att bakgrunden 
-                        skulle helst vara liggande för att undvika fula svarta ytor på sidorna.</p>
+                        attributerna autoplay, muted, loop och playsinline. Jag omvandlade mp4-formatet till webM med hjälp av programmet 
+                        HandBrake och använder i första hand webM då den har mycket mindre filstorlek med en fallback till mp4 för webbläsare 
+                        som inte stödjer webM. Det som missades var att bakgrunden skulle helst vara liggande för att undvika fula svarta ytor 
+                        på sidorna.</p>
                 </div>
             </div>
         </section>
