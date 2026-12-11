@@ -88,6 +88,7 @@ footer {
     width: 100%;          
     margin-inline: auto;
     padding: 5px 20px;
+    text-align: center;
 }
 
 /*Visning med en storskärm*/
